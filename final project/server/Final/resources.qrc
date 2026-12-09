@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>Images and icons/Background.jpg</file>
+        <file>Images and icons/facebook-app-symbol.png</file>
+        <file>Images and icons/instagram.png</file>
+        <file>Images and icons/linkedin.png</file>
+    </qresource>
+</RCC>
